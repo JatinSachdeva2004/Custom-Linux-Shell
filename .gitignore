@@ -1,0 +1,69 @@
+# .gitignore for Custom Linux Shell Project
+
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.exe
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Dependency files
+*.d
+
+# Valgrind reports
+valgrind_report.txt
+*.memcheck
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled binaries
+myshell
+myshell_debug
+
+# Test outputs
+*.test
+test_results/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+temp/
+
+# Core dumps
+core
+core.*
+
+# Generated documentation
+docs/html/
+docs/latex/
+
+# Configuration
+.config
+*.conf
+
+# History files
+.myshell_history
+.bash_history
+
+# Project-specific
+*.txt
+!requirements.txt
+!README*.txt
+
+# OS specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini

@@ -1,0 +1,49 @@
+# MyShell++ Configuration File
+# This file is loaded automatically at startup from ~/.myshellrc
+
+# Prompt customization
+prompt=myshell++:\033[1;34m\w\033[0m$ 
+
+# History settings
+history_size=2000
+
+# Enable/disable features
+enable_colors=true
+enable_autocomplete=true
+enable_scripting=true
+
+# Plugin directory
+plugin_dir=~/.myshell/plugins
+
+# Aliases
+alias ll='ls -la --color=auto'
+alias gs='git status'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias cls='clear'
+alias grep='grep --color=auto'
+
+# Environment variables
+export EDITOR=vim
+export PAGER=less
+
+# Functions
+function mkcd() {
+    mkdir -p "$1" && cd "$1"
+}
+
+function backup() {
+    cp "$1" "$1.backup.$(date +%Y%m%d_%H%M%S)"
+}
+
+function extract() {
+    if [ "$1" == "*.tar.gz" ]; then
+        tar -xzf "$1"
+    elif [ "$1" == "*.zip" ]; then
+        unzip "$1"
+    fi
+}
+
+# Startup message
+echo "MyShell++ loaded successfully!"
+echo "Type 'help' for available commands"
